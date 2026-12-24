@@ -106,15 +106,7 @@
 </div>
 -->
 
-## 📊 GitHub Stats  
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sid-gupta-007&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sid-gupta-007&theme=tokyonight&hide_border=true"/>
-</p>
-
----
 
 ## 🌐 Connect With Me  
 
